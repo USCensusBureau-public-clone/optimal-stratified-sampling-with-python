@@ -19,7 +19,7 @@ def callback(x, f, accepted):
 
 #get the annuity parameter.  That is, if you have a pot of money at time 0 and live for T years
 #how do you spread the money out over time
-#update 9 17 25 fixed error in equation for this formula
+
 def gen_annuity_parameter(interest_rate_in,n_t_in):
     annuity_out = interest_rate_in / (1 - (1+interest_rate_in)**(-n_t_in) )
     return annuity_out
@@ -237,8 +237,6 @@ def n_resp_per_domain_sim(p_in: int,
 #with an estimator where the domain size is unknown a priori, so the weights that each stratum
 #mean is given may vary between simulated samples
 
-#9 17 25, made update to make domain size known ahead of time, given I realized
-#I was likely messing up variance calculation with making it random before
 
 def adjust_domain_size(domain_freq_in: list[float],
                        strata_size_in: list[float],
