@@ -1,5 +1,5 @@
 #Jonathan Eggleston 
-#last updated 9 17 25
+#last updated 9 26 25
 
 #Code for creating optimal sampling rates under anticipated nonresponse.  This set of code is for an online panel
 
