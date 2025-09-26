@@ -61,7 +61,7 @@ Any opinions and conclusions expressed herein are those of the author and do not
 References
 ---------
  
-Mendelson, Jonathan, and Michael R. Elliott.  2024.  "Optimal Allocation Under Anticipated Nonresponse." Journal of Survey Statistics and Methodology: smae020.  Available at [DOI](https://doi.org/10.1093/jssam/smae020) 
+Mendelson, Jonathan, and Michael R. Elliott.  2024.  "Optimal Allocation Under Anticipated Nonresponse." Journal of Survey Statistics and Methodology 12 (5): 1405–29.  Available at [DOI](https://doi.org/10.1093/jssam/smae020) 
 
 Valliant, Richard, Jill A. Dever, and Frauke Kreuter. 2018. Practical Tools for Designing and Weighting Survey Samples. 2nd ed. New York: Springer.
 
