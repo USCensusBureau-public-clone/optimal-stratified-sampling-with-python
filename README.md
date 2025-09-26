@@ -1,5 +1,5 @@
 # optimal-stratified-sampling-with-python
-=========
+
 Description
 ---------
 
