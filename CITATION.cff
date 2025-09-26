@@ -1,0 +1,23 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: Optimal Stratified Sampling with Python
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Jonathan
+    family-names: Eggleston
+    email: jonathan.s.eggleston@census.gov
+    affiliation: U.S. Census Bureau
+repository-code: >-
+  https://github.com/uscensusbureau/entropy-balance-weighting/optimal_stratified_sampling/
+abstract: >-
+  This package calculates optimal sampling rates for a stratified sample
+keywords:
+  - survey
+  - sampling
+version: 1.0.0
+date-released: '2025-05-02'
