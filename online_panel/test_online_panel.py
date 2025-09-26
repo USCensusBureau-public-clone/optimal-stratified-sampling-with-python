@@ -1,11 +1,9 @@
 #!/usr/bin/env python
 # coding: utf-8
 
-# In[12]:
-
 
 #Jonathan Eggleston 
-#last updated 3 20 25
+#last updated 9 26 25
 
 #example of how to run the optimal sampling for online panel code
 #all these parameters are arbitrary and not based on the results for any one survey
@@ -13,8 +11,6 @@
 import pprint
 from optimal_sampling_online_panel_v1 import optimal_sampling_online_panel#
 
-
-# In[13]:
 
 
 #these parameters are for a very simple model with one mean and two strata that all have
@@ -88,9 +84,6 @@ if __name__ == "__main__":
     n_iter_basinhopping_test=10
 
 
-    # In[15]:
-
-
     solution=optimal_sampling_online_panel(
         n_strata=n_strata_test,
         n_topical=n_topical_test,
@@ -127,7 +120,6 @@ if __name__ == "__main__":
     pprint.pprint(solution)
 
 
-    # In[ ]:
 
 
 
